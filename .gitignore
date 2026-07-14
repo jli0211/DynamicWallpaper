@@ -1,0 +1,12 @@
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Generated launchd plist (produced from scripts/*.plist.template by install.sh)
+scripts/*.plist
